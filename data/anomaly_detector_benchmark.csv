@@ -1,0 +1,3 @@
+detector,precision,recall,f1_score,roc_auc,flagged_hours
+Isolation Forest (Multivariate),0.9514,1.0,0.9751,1.0,514
+Rolling 24h Z-Score (>3.5σ),0.69,0.7873,0.7354,0.9943,558

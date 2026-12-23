@@ -1,0 +1,6 @@
+cluster_id,anomaly_hours,avg_latency_ms,avg_packet_loss_pct,avg_jitter_ms,avg_cpu_pct,avg_throughput_util_pct,total_downtime_cost_usd,cluster_label
+1,142,128.81,4.3,22.38,96.57,36.76,226800.8,Router CPU / Thermal Saturation
+2,77,68.76,17.87,17.09,37.52,16.47,212618.17,Fiber Packet-Loss Degradation
+4,164,91.97,2.28,16.15,82.48,94.68,138195.17,Peak Traffic Congestion
+3,106,79.87,3.64,76.57,62.95,39.29,106657.04,BGP Routing Jitter Flap
+0,25,23.13,0.58,4.59,51.03,44.82,236.25,Borderline / Benign Drift

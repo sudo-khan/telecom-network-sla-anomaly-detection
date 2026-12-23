@@ -1,0 +1,16 @@
+node_id,node_code,region_id,node_type,hardware_gen,capacity_gbps,baseline_latency_ms,baseline_loss_pct
+101,US-East-CORE-01,1,Core Router,Gen4,400.0,14.0,0.12
+102,US-East-5G-02,1,5G Edge Tower,Gen2,120.0,25.5,0.32
+103,US-East-FIBER-03,1,Fiber Aggregation,Gen4,250.0,17.5,0.16
+104,US-West-CORE-01,2,Core Router,Gen4,400.0,14.0,0.12
+105,US-West-5G-02,2,5G Edge Tower,Gen3,120.0,22.0,0.24
+106,US-West-FIBER-03,2,Fiber Aggregation,Gen4,250.0,17.5,0.16
+107,EU-Central-CORE-01,3,Core Router,Gen4,400.0,14.0,0.12
+108,EU-Central-5G-02,3,5G Edge Tower,Gen3,120.0,22.0,0.24
+109,EU-Central-FIBER-03,3,Fiber Aggregation,Gen4,250.0,17.5,0.16
+110,UK-North-CORE-01,4,Core Router,Gen4,400.0,14.0,0.12
+111,UK-North-5G-02,4,5G Edge Tower,Gen2,120.0,25.5,0.32
+112,UK-North-FIBER-03,4,Fiber Aggregation,Gen4,250.0,17.5,0.16
+113,APAC-South-CORE-01,5,Core Router,Gen4,400.0,14.0,0.12
+114,APAC-South-5G-02,5,5G Edge Tower,Gen2,120.0,25.5,0.32
+115,APAC-South-FIBER-03,5,Fiber Aggregation,Gen4,250.0,17.5,0.16

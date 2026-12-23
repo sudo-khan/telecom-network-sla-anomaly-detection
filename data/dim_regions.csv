@@ -1,0 +1,6 @@
+region_id,region_name,enterprise_accounts,sla_latency_ms,sla_packet_loss_pct,sla_uptime_target_pct,hourly_sla_penalty_usd
+1,US-East,4200,45.0,1.0,99.9,4200.0
+2,US-West,3600,48.0,1.0,99.9,3800.0
+3,EU-Central,3900,42.0,0.8,99.95,4600.0
+4,UK-North,2400,50.0,1.2,99.85,2900.0
+5,APAC-South,3100,55.0,1.5,99.85,3400.0

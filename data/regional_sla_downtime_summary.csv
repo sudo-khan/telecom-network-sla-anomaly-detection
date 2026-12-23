@@ -1,0 +1,6 @@
+region_name,sla_uptime_target_pct,total_hours,breach_hours,outage_hours,total_downtime_cost_usd,breach_rate_pct,realized_uptime_pct
+APAC-South,99.85,6480,125,45.03,191377.46,1.93,99.305
+US-East,99.9,6480,122,34.57,181510.0,1.88,99.467
+EU-Central,99.95,6480,83,25.05,144008.77,1.28,99.613
+UK-North,99.85,6480,107,28.82,104484.53,1.65,99.555
+US-West,99.9,6480,54,13.35,63404.59,0.83,99.794
